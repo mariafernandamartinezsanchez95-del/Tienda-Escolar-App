@@ -34,7 +34,7 @@ const Login = () => {
 
   return (
     <div>
-      <h1 className="cecyflix-logo">ECYCAFE</h1>
+      <h1 className="cecyflix-logo">CECYCAFE</h1>
       <h2>{isRegistering ? 'Crear cuenta' : 'Iniciar sesión'}</h2>
 
       <form onSubmit={handleSubmit}>
